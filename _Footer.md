@@ -1,0 +1,1 @@
+Copyright © localstorage-slim.js 2021
