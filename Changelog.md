@@ -1,3 +1,9 @@
+**v1.3.0 (Feb 28th 2021)**
+- test: use UTC string
+- chore: Use gmt time, lint
+- fix: handle cases where keys could overlap
+- docs: Fix link  in doc
+
 **v1.2.0 (Feb 27th 2021)**
 - Allow setting a `global_ttl` option
 - Update docs
