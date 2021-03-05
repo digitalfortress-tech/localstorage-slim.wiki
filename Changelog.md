@@ -1,3 +1,8 @@
+**v1.5.0 (Mar 5th 2021)**
+- feat: flatten `config` args, update docs
+- Refactor `global_ttl` and `global_encrypt` to `ttl` and `encryption` respectively
+- docs: fix readme, add keywords
+
 **v1.4.0 (Mar 4th 2021)**
 - docs: update readme with encryption info
 - Add tests for encryption
