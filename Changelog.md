@@ -1,3 +1,9 @@
+**v1.6.0 (Mar 9th 2021)**
+- docs: add docs for newly added API methods
+- fix: use correct `enableEncryption` flag
+- feat: add `clear()`, `remove()` methods
+- docs: fix minor readme mixups
+
 **v1.5.0 (Mar 5th 2021)**
 - feat: flatten `config` args, update docs
 - Refactor `global_ttl` and `global_encrypt` to `ttl` and `encryption` respectively
