@@ -1,3 +1,13 @@
+**v1.7.0 (Mar 11th 2021)**
+- docs: add api method `flush()`
+- feat: flush on init internally, deprecate config option `flushOnInit`
+- test: fix tests for flush method
+- feat: fix flush method and add relevant tests
+- test: verify that ttl is not encrypted
+- feat: when encryption is enabled, do not encrypt ttl
+- feat: Add `flush()` method, `flushOnInit` config option
+- chore: optimize obfus fn, update readme
+
 **v1.6.0 (Mar 9th 2021)**
 - docs: add docs for newly added API methods
 - fix: use correct `enableEncryption` flag
