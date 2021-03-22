@@ -1,3 +1,7 @@
+**v1.8.0 (Mar 22nd 2021)**
+- docs: update readme
+- chore: refactor `enableEncryption` to `encrypt`
+
 **v1.7.0 (Mar 11th 2021)**
 - docs: add api method `flush()`
 - feat: flush on init internally, deprecate config option `flushOnInit`
