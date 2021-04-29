@@ -1,3 +1,9 @@
+**v1.9.0 (April 29th 2021)**
+- chore: use generics for types
+- docs: clarify flush API method
+- chore: move repo homepage to organisation
+- docs: fix number of args for `set()`
+
 **v1.8.0 (Mar 22nd 2021)**
 - docs: update readme
 - chore: refactor `enableEncryption` to `encrypt`
