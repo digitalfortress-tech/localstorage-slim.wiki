@@ -1,3 +1,8 @@
+**v1.9.1 (May 14th 2021)**
+- chore: update make recipe
+- fix: JSON.parse() in flush() throws an error
+- docs: correct the import statement
+
 **v1.9.0 (April 29th 2021)**
 - chore: use generics for types
 - docs: clarify flush API method
