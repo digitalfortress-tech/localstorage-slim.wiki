@@ -1,3 +1,6 @@
+**v1.9.2 (June 17th 2021)**
+- chore: improve verification for LocalStorage support
+
 **v1.9.1 (May 14th 2021)**
 - chore: update make recipe
 - fix: JSON.parse() in flush() throws an error
