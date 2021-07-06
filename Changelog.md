@@ -1,3 +1,8 @@
+**v1.9.4 (July 6th 2021)**
+- 🏷️ Fix types of default export
+- 📝 update downloads badge
+- 🏷️ link types
+
 **v1.9.2 (June 17th 2021)**
 - chore: improve verification for LocalStorage support
 
