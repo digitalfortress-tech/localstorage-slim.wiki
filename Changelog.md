@@ -1,4 +1,5 @@
-**v1.9.4 (July 6th 2021)**
+**v1.9.5 (July 6th 2021)**
+- 🐛 Fix library export
 - 🏷️ Fix types of default export
 - 📝 update downloads badge
 - 🏷️ link types
