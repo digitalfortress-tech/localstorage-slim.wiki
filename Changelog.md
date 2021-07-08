@@ -1,3 +1,7 @@
+
+**v1.9.7 (July 8th 2021)**
+- 🏷️ export custom type definitions correctly
+
 **v1.9.5 (July 6th 2021)**
 - 🐛 Fix library export
 - 🏷️ Fix types of default export
