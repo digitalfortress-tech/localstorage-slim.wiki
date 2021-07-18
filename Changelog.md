@@ -1,3 +1,14 @@
+**v2.0.0 (July 18th 2021)**
+- 📝 docs: clarify configuration types
+- ✅🎨 test: add cipher tests, optimize others
+- ✨ feat: add decrypt flag
+- 📝 docs: mention support for different ciphers
+- ⚡️ test: improve timings
+- ✅ ➕ add crypto-js, test with AES encryption
+- 📝 docs: add link to localstorage encryption
+- ✅ add tests to verify encryption of objects and arrays
+- ✅ fix encryption/decryption tests
+- 🐛 fix default encryption of objects, arrays 
 
 **v1.9.7 (July 8th 2021)**
 - 🏷️ export custom type definitions correctly
