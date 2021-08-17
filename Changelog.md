@@ -1,6 +1,6 @@
 **v2.1.0 (Aug 17th 2021)**
-📝 docs: add working screenshot
-⚡️ chore: optimise flush on init, deprecate check-flag
+- 📝 docs: add working screenshot
+- ⚡️ chore: optimise flush on init, deprecate check-flag
 
 **v2.0.0 (July 18th 2021)**
 - 📝 docs: clarify configuration types
