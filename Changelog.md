@@ -1,3 +1,6 @@
+**v2.1.1 (Aug 30th 2021)**
+- chore: correct the browser field in the `package.json` file
+
 **v2.1.0 (Aug 17th 2021)**
 - 📝 docs: add working screenshot
 - ⚡️ chore: optimise flush on init, deprecate check-flag
