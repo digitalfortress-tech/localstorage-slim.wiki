@@ -1,3 +1,6 @@
+**v2.2.0 (Nov 8th 2021)**
+- 🐛 Fix SupportLS function
+
 **v2.1.1 (Aug 30th 2021)**
 - chore: correct the browser field in the `package.json` file
 
