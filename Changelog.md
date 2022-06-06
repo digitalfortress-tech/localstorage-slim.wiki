@@ -1,3 +1,12 @@
+**v2.3.0 (June 6th 2022)**
+- 🔨 Update issue template, PR template, funding info 
+- 📝 docs: fix typos, make more intuitive 
+- ⚡️🩹 early check for ttl, improve perf 
+- 🔧 npm audit fixes 
+- 📝 docs: Add donate via paypal shield 
+- 📝 update github issue template 
+- Setup code scanning analysis workflow
+
 **v2.2.0 (Nov 8th 2021)**
 - 🐛 Fix SupportLS function
 
