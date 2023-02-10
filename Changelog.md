@@ -1,3 +1,10 @@
+**v2.4.0 (10 Feb 2023)**
+- 🗑️ chore: remove unused param in catch block
+- ⏪️ chore: revert target to support webpack and older versions of rollup
+- 📝 docs: add cdn hits badge
+- ⚡️ chore: update target build
+- ⬆️ chore: upgrade npm dev deps
+
 **v2.3.0 (June 6th 2022)**
 - 🔨 Update issue template, PR template, funding info 
 - 📝 docs: fix typos, make more intuitive 
