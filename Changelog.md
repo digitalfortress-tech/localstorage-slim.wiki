@@ -1,3 +1,22 @@
+**v2.5.0 (01 Sep 2023)**
+
+- 🔖 minor version bump to v2.5.0. Closes #25 
+- 📄 docs: add link to downloads ref 
+- 📝 docs: add details about the new storage config option 
+- ✨✅ feat: flush items set by ls alone, add unit tests 
+- ✨ feat: return raw value for get API when value is set by external libs 
+- 🐛 fix: catch parsing error for values written to ls by external libs 
+- ♻️ chore: refactor obfus to encryptor 
+- ♻️ chore: refactor memoryStore into a helper instead of an IIFE 
+- 🚧 chore: temporary fallback to in memory store 
+- 🏷️ chore: update localConfig types 
+- 🩹 fix: fallback to custom storage correctly 
+- ✨🗑️ chore: deprecate in memory store, allow using sessionStorage Fixes #16 
+- ✨🔥🗑️ feat: setup inmemory store, add possibility to use sessionStorage, deprecate LSsupport check 
+- ✨🚧 feat: add a fallback store 
+- 👷 feat: replace travisCI with circleCI
+
+
 **v2.4.0 (10 Feb 2023)**
 - 🗑️ chore: remove unused param in catch block
 - ⏪️ chore: revert target to support webpack and older versions of rollup
