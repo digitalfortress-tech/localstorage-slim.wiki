@@ -1,3 +1,6 @@
+**v2.6.0 (13 Sep 2023)**
+- Fix exception handling when 3rd-party cookies are disabled
+
 **v2.5.0 (01 Sep 2023)**
 
 - 🔖 minor version bump to v2.5.0. Closes #25 
