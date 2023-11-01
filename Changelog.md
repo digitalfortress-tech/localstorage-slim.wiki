@@ -1,3 +1,6 @@
+**v2.7.0 (01 Nov 2023)**
+- Fix a bug in ls.flush(). Credits: @Res260
+
 **v2.6.0 (13 Sep 2023)**
 - Fix exception handling when 3rd-party cookies are disabled
 
