@@ -1,6 +1,6 @@
 # FAQ (Frequently Asked Questions)
 
-## How to use localStorage and sessionStorage together with this library ? 
+## 1. How to use localStorage and sessionStorage together with this library ? 
 
 currently, switching between 2 different storage types on the fly within the same instance is not supported.
 The typing info should have been more specific along with some documentation. Thanks to you, this typing info will be added in the next release. 
@@ -14,7 +14,7 @@ import ls from 'localstorage-slim';
 import ss from 'localstorage-slim';
 
 
-ss.config.storage = sessionStorage;  // configure sessionStorage globally
+ss.config.storage = sessionStorage;  // configure this instance to use sessionStorage globally
 // ls.config.storage = localStorage; (this is not required since the library defaults to using localStorage)
 
 ss.set('item 1', 'value 1'); // stored in sessionStorage
@@ -33,7 +33,7 @@ window.ss = {
  ...window.ls
 } ;
 
-window.ss.config.storage = sessionStorage; // configure sessionStorage globally
+window.ss.config.storage = sessionStorage; // configure this instance to use sessionStorage globally
 // window.ls.config.storage = localStorage; // this line is not needed as it defaults to using localStorage
 
 window.ss.set('item 1', 'value 1'); // stored in sessionStorage
