@@ -1,3 +1,8 @@
+**v2.7.1 (15 avril 2024)**
+- 🏷️🩹 fix: typing info for localConfig 
+- 💸 Update open-collective funding info 
+- 💸 Update funding info
+
 **v2.7.0 (01 Nov 2023)**
 - Fix a bug in ls.flush(). Credits: @Res260
 
