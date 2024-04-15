@@ -31,9 +31,8 @@ window.ss.set('item 1', 'value 1'); // stored in sessionStorage
 window.ls.set('item A', 'value A'); // stored in localStorage
 ```
 
-currently, switching between 2 different storage types on the fly within the same instance is not supported.
-The typing info should have been more specific along with some documentation. Thanks to you, this typing info will be added in the next release. 
-However, currently, you can use either localStorage or sessionStorage but **not both on the same instance**.
-So what you did in your JS fiddle (_`ls.set('x', {storage: sessionStorage});`_ ) has no effect because the storage option is completely ignored while using the `get()` or `set()` API. you can only define the storage globally. 
+**Note:** Switching between 2 different storage types on the fly within the same instance is not supported.
+You can use either localStorage or sessionStorage but **not both on the same instance**.
+As an example, imagine that your global storage config uses the default value, then doing (_`ls.set('x', {storage: sessionStorage});`_ ) has no effect because the storage option is completely ignored while using the `get()` or `set()` API. The value will be set in localStorage and not in sessionStorage. To use sessionStorage alone, you must set that storage config option globally before using the `get()`/`set()` API
 
 ---
