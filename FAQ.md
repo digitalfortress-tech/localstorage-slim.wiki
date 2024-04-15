@@ -1,6 +1,4 @@
-# FAQ (Frequently Asked Questions)
-
-## 1. How to use localStorage and sessionStorage together with this library ? 
+# 1. How to use localStorage and sessionStorage together with this library ? 
 
 To to use both sessionStorage and localStorage together with this library with ESM, you will have to duplicate your imports, for example
 
